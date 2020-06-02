@@ -13,3 +13,5 @@ WHERE commission_pct IS NULL;/Users/tregubov/Desktop/Screenshot 2020-06-03 at 00
 
 
 ![](https://user-images.githubusercontent.com/7369720/83572094-9e894c00-a531-11ea-84ab-c79a74d20909.png)
+
+![](https://user-images.githubusercontent.com/7369720/83572760-d04ee280-a532-11ea-8307-24136837c5ec.png)
