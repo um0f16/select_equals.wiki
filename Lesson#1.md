@@ -7,6 +7,6 @@
 select * from dual; --точка с запятой обозначает конец команды
 select * from dual where dummy=X
 ```
-
+![logical operators](https://user-images.githubusercontent.com/7369720/83571290-2cfcce00-a530-11ea-8db5-c095c667c8f3.png)
 SELECT last_name, commission_pct FROM employees
 WHERE commission_pct IS NULL;/Users/tregubov/Desktop/Screenshot 2020-06-03 at 00.19.08.png
