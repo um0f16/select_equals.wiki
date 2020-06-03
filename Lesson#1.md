@@ -33,7 +33,7 @@ WHERE condition(s)];
 * <
 * \>
 * <=
-* >=
+* \>=
 * <>
 * IN
 * BETWEEN (value) AND (value)
