@@ -20,7 +20,7 @@ SELECT *|{[DISTINCT] column|expression [alias],...} FROM table [WHERE conditio
 
 Пример:
 ```sql
-SELECT last_name, salary FROM employees WHERE salary = 1000;
+SELECT last_name, salary FROM employees WHERE salary = 1000;
 ```
 
 ## Операторы сравнения
