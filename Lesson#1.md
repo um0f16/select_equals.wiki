@@ -96,12 +96,15 @@ TBD
 
 ## Операторы логического объединения
 ### Оператор AND
+TBD
 ### Оператор OR
+TBD
+### Оператор NOT
+![](https://user-images.githubusercontent.com/7369720/83572094-9e894c00-a531-11ea-84ab-c79a74d20909.png)
 ### Взаимодействие операторов
 ![logical operators](https://user-images.githubusercontent.com/7369720/83571290-2cfcce00-a530-11ea-8db5-c095c667c8f3.png)
 
 
-![](https://user-images.githubusercontent.com/7369720/83572094-9e894c00-a531-11ea-84ab-c79a74d20909.png)
 ## Порядок выполнения операторов
 
 
