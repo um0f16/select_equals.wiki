@@ -78,12 +78,31 @@ WHERE 'SA_REP'||'King' = job_id||last_name
 WHERE job_id||last_name ='SA_REP'||'King'
 */
 ```
+**Сравнение временных столбцов**
+TBD
 
+### Операторы <,\>,<=,>=
+TBD
+### Операторы !=,<>
+TBD
+### Оператор IN
+TBD
+### Оператор BETWEEN AND
+TBD
+### Оператор LIKE
+TBD
+### Операторы IS NULL, IS NOT NULL
+TBD
+
+## Операторы логического объединения
+### Оператор AND
+### Оператор OR
+### Взаимодействие операторов
 ![logical operators](https://user-images.githubusercontent.com/7369720/83571290-2cfcce00-a530-11ea-8db5-c095c667c8f3.png)
-SELECT last_name, commission_pct FROM employees
-WHERE commission_pct IS NULL;/Users/tregubov/Desktop/Screenshot 2020-06-03 at 00.19.08.png
 
 
 ![](https://user-images.githubusercontent.com/7369720/83572094-9e894c00-a531-11ea-84ab-c79a74d20909.png)
+## Порядок выполнения операторов
+
 
 ![](https://user-images.githubusercontent.com/7369720/83572760-d04ee280-a532-11ea-8307-24136837c5ec.png)
