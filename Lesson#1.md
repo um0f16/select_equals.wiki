@@ -80,12 +80,29 @@ WHERE job_id||last_name ='SA_REP'||'King'
 */
 ```
 **Сравнение временных столбцов**
-TBD
+```sql
+SELECT employee_id FROM job_history WHERE start_date ='01-JAN-99';
+SELECT employee_id FROM job_history WHERE start_date = end_date;
+SELECT employee_id FROM job_history WHERE start_date ='01-JAN-2001';
+SELECT employee_id FROM job_history WHERE start_date ='01-JAN-01';
+
+SELECT start_date, employee_id
+FROM job_history
+WHERE start_date + 1 = '25-MAR-06';
+```
 
 ### Операторы <,\>,<=,>=
-TBD
+```sql
+SELECT last_name, salary FROM employees
+WHERE salary > 5000;
+SELECT last_name, salary FROM employees
+WHERE salary < 3000;
+SELECT last_name, salary FROM employees
+WHERE salary <= 3000;
+```
+
 ### Операторы !=,<>
-TBD
+
 ### Оператор IN
 TBD
 ### Оператор BETWEEN AND
